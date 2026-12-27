@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Lumière</title>
+
+  <!-- 21강: 구글 폰트 (Noto Sans KR) — 내 CSS보다 위에 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- 19강: 외부 CSS 연결 -->
+  <link rel="stylesheet" href="css/style24.css">
+</head>
+<body>
+
+  <!-- 16강: 머리 -->
+  <header>
+    <!-- 13강: 로고 이미지에 링크 -->
+    <a href="index.html">
+      <img src="images/logo2.png" alt="Café Lumière 홈" width="60">
+    </a>
+    <h1>Café Lumière</h1>
+    <p>향긋한 하루의 시작, <strong>동네 작은 카페</strong>입니다.</p>
+
+    <!-- 11·12강: 메뉴바 -->
+    <nav>
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="about.html">소개</a></li>
+        <li><a href="#menu">메뉴</a></li>
+        <li><a href="https://instagram.com/..." target="_blank">인스타그램</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 16강: 본문 -->
+  <main>
+
+    <!-- 17강: 카페 소개 영상 -->
+    <section>
+      <h2>카페 소개</h2>
+      <!-- 유튜브 [공유] → [퍼가기]에서 복사한 코드를 여기에 붙여넣기 -->
+    </section>
+
+    <!-- 20강: id="menu" → 메뉴바의 #menu 링크와 연결 -->
+    <section id="menu">
+      <h2>오늘의 메뉴</h2>
+
+      <!-- 13강: 사진과 설명 -->
+      <figure>
+        <img src="images/latte.jpg" alt="라떼 아트가 그려진 바닐라 라떼" width="300">
+        <figcaption>오늘의 추천</figcaption>
+      </figure>
+
+      <!-- 11강: 중첩 목록 / 20강: 가격에 class="price" -->
+      <ul>
+        <li>커피
+          <ul>
+            <li>아메리카노 <span class="price">3,000원</span></li>
+            <li>바닐라 라떼가 <em>정말</em> 맛있어요. <span class="price">4,000원</span></li>
+          </ul>
+        </li>
+        <li>디저트
+          <ul>
+            <li>수제 쿠키 <span class="price">2,500원</span></li>
+          </ul>
+        </li>
+      </ul>
+
+      <!-- 14강: 음료 가격표 -->
+      <table border="1">
+        <caption>음료 가격표</caption>
+        <thead>
+          <tr>
+            <th>메뉴</th>
+            <th>HOT</th>
+            <th>ICE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>아메리카노</td>
+            <td>3,000원</td>
+            <td>3,500원</td>
+          </tr>
+          <tr>
+            <td>바닐라 라떼</td>
+            <td>4,000원</td>
+            <td>4,500원</td>
+          </tr>
+          <tr>
+            <td>수제 쿠키</td>
+            <td colspan="2">2,500원</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>주문 방법</h3>
+      <ol>
+        <li>메뉴 고르기</li>
+        <li>카운터에서 주문</li>
+        <li>진동벨 받기</li>
+      </ol>
+    </section>
+
+    <!-- 15강: 예약 폼 -->
+    <section>
+      <h2>자리 예약</h2>
+      <form>
+        <label for="name">이름</label>
+        <input type="text" id="name" name="name" placeholder="홍길동" required><br>
+
+        <label for="phone">연락처</label>
+        <input type="tel" id="phone" name="phone" placeholder="010-0000-0000"><br>
+
+        <label for="date">날짜</label>
+        <input type="date" id="date" name="date"><br>
+
+        <label for="people">인원</label>
+        <select id="people" name="people">
+          <option value="1">1명</option>
+          <option value="2">2명</option>
+          <option value="3">3명</option>
+          <option value="4">4명</option>
+        </select><br>
+
+        좌석
+        <input type="radio" id="window" name="seat" value="window">
+        <label for="window">창가</label>
+        <input type="radio" id="inside" name="seat" value="inside">
+        <label for="inside">실내</label><br>
+
+        <button>예약하기</button>
+      </form>
+    </section>
+
+    <!-- 오시는 길 -->
+    <section>
+      <h2>오시는 길</h2>
+      <p>
+        서울시 마포구 연남로 12<br>
+        전화 주문: <a href="tel:02-123-4567">02-123-4567</a>
+      </p>
+      <!-- 20강: 공지에 class="notice" -->
+      <p class="notice">매주 월요일은 <strong>휴무</strong>입니다.</p>
+      <!-- 17강: 구글 지도 [공유] → [지도 퍼가기] → [HTML 복사] 코드를 여기에 붙여넣기 -->
+    </section>
+
+  </main>
+
+  <!-- 16강: 바닥 -->
+  <footer>
+    <p>&copy; 2026 Café Lumière</p>
+  </footer>
+
+</body>
+</html>

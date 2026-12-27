@@ -1,0 +1,46 @@
+body {
+    background-color: #fff8f0;
+    font-family: sans-serif;
+    padding: 30px;
+}
+/* 카페 이름 */
+h1 {
+    text-align: center;
+    color: #7c2d12;
+    font-size: 2.5rem;
+}
+
+/* 오늘의 메뉴 카드 */
+.menu {
+    background-color: white;
+    border: 2px solid #fbd3a8;
+    border-radius: 15px;
+    padding: 20px 30px;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.menu h2 {
+    color: #7c2d12;
+}
+
+.menu li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* 가격 강조 */
+.price {
+    color: #ea580c;
+    font-weight: bold;
+}
+
+/* 휴무 안내 박스 */
+.notice {
+    background-color: #fef6c7;
+    border-top: 25px solid #fde0c2;
+    border-radius: 12px;
+    padding: 20px 25px;
+    font-size: 18px;
+}

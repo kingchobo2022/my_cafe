@@ -1,0 +1,80 @@
+/* 22강: 크기 계산을 쉽게 — 맨 위에! */
+* {
+  box-sizing: border-box;
+}
+
+/* 19·21강: 페이지 기본 모양 */
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  color: #3F3F46;
+  line-height: 1.6;
+  background-color: #FFF7ED;
+  margin: 0;              /* 브라우저 기본 여백 없애기 → 헤더 사진이 화면 끝까지 */
+}
+
+/* 24강: 헤더에 카페 사진 + 반투명 검은 막 */
+header {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../images/cafe-bg.jpg");   /* CSS 파일 기준 → ../ 꼭! */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 3rem 1rem;
+}
+
+/* 21강 → 24강: 제목 (어두운 사진 위라 흰색으로) */
+h1 {
+  color: white;           /* #7C2D12 → white */
+  font-size: 2.5rem;      /* 23강: 40px → 2.5rem */
+  text-align: center;
+}
+
+h2 {
+  color: #7C2D12;
+}
+
+/* 23강: 본문 폭 제한 + 가운데 정렬 */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* 23·24강: 사진이 넘치지 않게 + 둥근 모서리 */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* 22·23강: 구역 사이 간격 */
+section {
+  margin-bottom: 1.5rem;
+}
+
+/* 20·22·24강: 메뉴 구역 카드 */
+#menu {
+  background-color: white;
+  padding: 1.5rem;
+  border: 1px solid #FED7AA;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+ul {
+    background-color: #cdcdcd;
+}
+
+/* 20·21강: 가격 강조 */
+.price {
+  color: #EA580C;
+  font-weight: 700;
+}
+
+/* 20·22강: 휴무 공지 */
+.notice {
+  background-color: #FEF3C7;
+  padding: 12px 16px;
+  border-radius: 8px;
+}
